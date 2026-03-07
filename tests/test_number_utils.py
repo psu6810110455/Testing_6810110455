@@ -17,3 +17,8 @@ class PrimeListTest(unittest.TestCase):
         prime_list = [4, 6, 8, 10]
         is_prime = is_prime_list(prime_list)
         self.assertFalse(is_prime)
+
+    def test_give_composite_list_return_false(self):
+        prime_list = [9, 15, 21, 25]
+        is_prime = is_prime_list(prime_list)
+        self.assertFalse(is_prime)
