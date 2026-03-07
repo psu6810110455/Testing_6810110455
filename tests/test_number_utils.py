@@ -27,3 +27,18 @@ class PrimeListTest(unittest.TestCase):
         prime_list = [2, 3, 4, 5]
         is_prime = is_prime_list(prime_list)
         self.assertFalse(is_prime)
+
+    def test_give_negative_list_return_false(self):
+        prime_list = [-1, -2, -3]
+        is_prime = is_prime_list(prime_list)
+        self.assertFalse(is_prime)
+
+    def test_give_zero_list_return_false(self):
+        prime_list = [0]
+        is_prime = is_prime_list(prime_list)
+        self.assertFalse(is_prime)
+
+    def test_give_empty_list_return_true(self):
+        prime_list = []
+        is_prime = is_prime_list(prime_list)
+        self.assertTrue(is_prime)
